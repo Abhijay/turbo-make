@@ -1,0 +1,47 @@
+{
+    "name": "turbo-make",
+    "version": "1.0.0",
+    "description": "A CLI tool to scaffold new apps and packages in monorepos",
+    "main": "dist/index.js",
+    "bin": {
+        "turbo-make": "./dist/cli.js"
+    },
+    "scripts": {
+        "build": "tsc",
+        "dev": "tsx src/cli.ts",
+        "test": "vitest",
+        "test:run": "vitest run",
+        "test:coverage": "vitest run --coverage",
+        "format": "prettier . --write",
+        "format:check": "prettier . --check",
+        "prepublishOnly": "pnpm build",
+        "check-types": "tsc --noEmit"
+    },
+    "keywords": [
+        "monorepo",
+        "scaffold",
+        "generator",
+        "turbo",
+        "workspace",
+        "cli"
+    ],
+    "author": "",
+    "license": "MIT",
+    "files": [
+        "dist",
+        "README.md",
+        "LICENSE"
+    ],
+    "dependencies": {},
+    "devDependencies": {
+        "@types/node": "^18.11.17",
+        "@vitest/coverage-v8": "^2.1.8",
+        "prettier": "^2.8.1",
+        "tsx": "^4.7.0",
+        "typescript": "^5.0.0",
+        "vitest": "^2.1.8"
+    },
+    "engines": {
+        "node": ">=16.0.0"
+    }
+}
